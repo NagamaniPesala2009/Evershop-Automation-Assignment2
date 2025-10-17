@@ -1,0 +1,3 @@
+✅ Database connected successfully
+Product count: 107
+updated productname stored in db   :"Laptop_1760692022510"

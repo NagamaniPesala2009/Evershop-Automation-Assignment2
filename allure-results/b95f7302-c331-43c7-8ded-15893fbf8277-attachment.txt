@@ -1,0 +1,2 @@
+✅ Toaster message validated successfully!
+✅ Product name  "Mobile_1760700046644"updated to "Laptop_1760700046644" successfully.

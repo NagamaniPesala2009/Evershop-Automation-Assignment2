@@ -1,0 +1,2 @@
+✅ Toaster message validated successfully!
+✅ Product "tes nameee_1760682432531" successfully created in product grid.

@@ -1,0 +1,2 @@
+✅ Toaster message validated successfully!
+✅ Image "testimage.jpg" uploaded successfully: /assets/catalog/8719/9367/testimage.jpg

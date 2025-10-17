@@ -1,0 +1,476 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - link "EVERSHOP" [ref=e6] [cursor=pointer]:
+      - /url: http://localhost:3000/admin
+      - img [ref=e7]
+      - generic [ref=e11]: EVERSHOP
+    - generic [ref=e14]:
+      - img [ref=e16]
+      - textbox "Search" [ref=e18]
+    - link "A" [ref=e23] [cursor=pointer]:
+      - /url: "#"
+  - generic [ref=e24]:
+    - list [ref=e28]:
+      - listitem [ref=e29]:
+        - generic [ref=e32]: Quick links
+        - list [ref=e33]:
+          - listitem [ref=e34]:
+            - link "Dashboard" [ref=e35] [cursor=pointer]:
+              - /url: http://localhost:3000/admin
+              - img [ref=e37]
+              - text: Dashboard
+          - listitem [ref=e39]:
+            - link "New Product" [ref=e40] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/products/new
+              - img [ref=e42]
+              - text: New Product
+          - listitem [ref=e45]:
+            - link "New Coupon" [ref=e46] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/coupon/new
+              - img [ref=e48]
+              - text: New Coupon
+      - listitem [ref=e51]:
+        - generic [ref=e54]: Catalog
+        - list [ref=e55]:
+          - listitem [ref=e56]:
+            - link "Products" [ref=e57] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/products
+              - img [ref=e59]
+              - text: Products
+          - listitem [ref=e62]:
+            - link "Categories" [ref=e63] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/categories
+              - img [ref=e65]
+              - text: Categories
+          - listitem [ref=e67]:
+            - link "Collections" [ref=e68] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/collections
+              - img [ref=e70]
+              - text: Collections
+          - listitem [ref=e72]:
+            - link "Attributes" [ref=e73] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/attributes
+              - img [ref=e75]
+              - text: Attributes
+      - listitem [ref=e77]:
+        - generic [ref=e80]: Sale
+        - list [ref=e81]:
+          - listitem [ref=e82]:
+            - link "Orders" [ref=e83] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/orders
+              - img [ref=e85]
+              - text: Orders
+      - listitem [ref=e87]:
+        - generic [ref=e90]: Customer
+        - list [ref=e91]:
+          - listitem [ref=e92]:
+            - link "Customers" [ref=e93] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/customers
+              - img [ref=e95]
+              - text: Customers
+      - listitem [ref=e97]:
+        - generic [ref=e100]: Promotion
+        - list [ref=e101]:
+          - listitem [ref=e102]:
+            - link "Coupons" [ref=e103] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/coupons
+              - img [ref=e105]
+              - text: Coupons
+      - listitem [ref=e108]:
+        - generic [ref=e111]: CMS
+        - list [ref=e112]:
+          - listitem [ref=e113]:
+            - link "Pages" [ref=e114] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/pages
+              - img [ref=e116]
+              - text: Pages
+          - listitem [ref=e118]:
+            - link "Widgets" [ref=e119] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/widgets
+              - img [ref=e121]
+              - text: Widgets
+      - listitem [ref=e123]:
+        - generic [ref=e125]:
+          - img [ref=e127]
+          - link "Setting" [ref=e129] [cursor=pointer]:
+            - /url: http://localhost:3000/admin/setting/store
+        - list
+    - generic [ref=e130]:
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - heading "Products" [level=1] [ref=e135]
+          - link "New Product" [ref=e137] [cursor=pointer]:
+            - /url: http://localhost:3000/admin/products/new
+        - generic [ref=e138]:
+          - generic [ref=e140]:
+            - heading "Status Product type" [level=3] [ref=e141]:
+              - generic [ref=e143]:
+                - textbox "Search" [active] [ref=e146]
+                - button "Status" [ref=e149] [cursor=pointer]:
+                  - generic [ref=e150]: Status
+                  - img [ref=e151]
+                - button "Product type" [ref=e154] [cursor=pointer]:
+                  - generic [ref=e155]: Product type
+                  - img [ref=e156]
+            - link "Clear filter" [ref=e160] [cursor=pointer]:
+              - /url: "#"
+          - table [ref=e161]:
+            - rowgroup [ref=e162]:
+              - row "Thumbnail Name Price SKU Stock Status" [ref=e163]:
+                - cell [ref=e164]:
+                  - generic [ref=e167] [cursor=pointer]:
+                    - checkbox
+                - cell "Thumbnail" [ref=e169]:
+                  - generic [ref=e171]: Thumbnail
+                - cell "Name" [ref=e172]:
+                  - generic [ref=e173]:
+                    - generic [ref=e174]: Name
+                    - button [ref=e176] [cursor=pointer]:
+                      - img [ref=e177]
+                - cell "Price" [ref=e180]:
+                  - generic [ref=e181]:
+                    - generic [ref=e182]: Price
+                    - button [ref=e184] [cursor=pointer]:
+                      - img [ref=e185]
+                - cell "SKU" [ref=e188]:
+                  - generic [ref=e190]: SKU
+                - cell "Stock" [ref=e191]:
+                  - generic [ref=e192]:
+                    - generic [ref=e193]: Stock
+                    - button [ref=e195] [cursor=pointer]:
+                      - img [ref=e196]
+                - cell "Status" [ref=e199]:
+                  - generic [ref=e200]:
+                    - generic [ref=e201]: Status
+                    - button [ref=e203] [cursor=pointer]:
+                      - img [ref=e204]
+            - rowgroup [ref=e207]:
+              - row
+              - row "tes nameee_1760691757393 tes nameee_1760691757393 $123,456.00 tesSKUuu_1760691757393 3" [ref=e208]:
+                - cell [ref=e209]:
+                  - generic [ref=e212] [cursor=pointer]:
+                    - checkbox
+                - cell "tes nameee_1760691757393" [ref=e214]:
+                  - img "tes nameee_1760691757393" [ref=e216]
+                - cell "tes nameee_1760691757393" [ref=e217]:
+                  - link "tes nameee_1760691757393" [ref=e219] [cursor=pointer]:
+                    - /url: /admin/products/edit/92dec9c3-2df0-47d0-bf18-92c822bbbd1a
+                - cell "$123,456.00" [ref=e220]:
+                  - generic [ref=e221]: $123,456.00
+                - cell "tesSKUuu_1760691757393" [ref=e222]
+                - cell "3" [ref=e223]:
+                  - generic [ref=e224]: "3"
+                - cell [ref=e225]
+              - row "testnameupdate_1760691513546 testnameupdate_1760691513546 $123,456.00 tesSKUuu_1760691513546 3" [ref=e228]:
+                - cell [ref=e229]:
+                  - generic [ref=e232] [cursor=pointer]:
+                    - checkbox
+                - cell "testnameupdate_1760691513546" [ref=e234]:
+                  - img "testnameupdate_1760691513546" [ref=e236]
+                - cell "testnameupdate_1760691513546" [ref=e237]:
+                  - link "testnameupdate_1760691513546" [ref=e239] [cursor=pointer]:
+                    - /url: /admin/products/edit/333f45cc-f801-4f50-a632-f2db807e89c1
+                - cell "$123,456.00" [ref=e240]:
+                  - generic [ref=e241]: $123,456.00
+                - cell "tesSKUuu_1760691513546" [ref=e242]
+                - cell "3" [ref=e243]:
+                  - generic [ref=e244]: "3"
+                - cell [ref=e245]
+              - row "testnameupdate_1760691267034 testnameupdate_1760691267034 $123,456.00 tesSKUuu_1760691267034 3" [ref=e248]:
+                - cell [ref=e249]:
+                  - generic [ref=e252] [cursor=pointer]:
+                    - checkbox
+                - cell "testnameupdate_1760691267034" [ref=e254]:
+                  - img "testnameupdate_1760691267034" [ref=e256]
+                - cell "testnameupdate_1760691267034" [ref=e257]:
+                  - link "testnameupdate_1760691267034" [ref=e259] [cursor=pointer]:
+                    - /url: /admin/products/edit/5018d2fd-1cb9-4faf-960a-30107d9f03c8
+                - cell "$123,456.00" [ref=e260]:
+                  - generic [ref=e261]: $123,456.00
+                - cell "tesSKUuu_1760691267034" [ref=e262]
+                - cell "3" [ref=e263]:
+                  - generic [ref=e264]: "3"
+                - cell [ref=e265]
+              - row "testnameupdate_1760687703521 testnameupdate_1760687703521 $123,456.00 tesSKUuu_1760687703521 3" [ref=e268]:
+                - cell [ref=e269]:
+                  - generic [ref=e272] [cursor=pointer]:
+                    - checkbox
+                - cell "testnameupdate_1760687703521" [ref=e274]:
+                  - img "testnameupdate_1760687703521" [ref=e276]
+                - cell "testnameupdate_1760687703521" [ref=e277]:
+                  - link "testnameupdate_1760687703521" [ref=e279] [cursor=pointer]:
+                    - /url: /admin/products/edit/da243c48-d19d-465d-b396-4e9c0185e393
+                - cell "$123,456.00" [ref=e280]:
+                  - generic [ref=e281]: $123,456.00
+                - cell "tesSKUuu_1760687703521" [ref=e282]
+                - cell "3" [ref=e283]:
+                  - generic [ref=e284]: "3"
+                - cell [ref=e285]
+              - row "testnameupdate_1760686848907 testnameupdate_1760686848907 $123,456.00 tesSKUuu_1760686848907 3" [ref=e288]:
+                - cell [ref=e289]:
+                  - generic [ref=e292] [cursor=pointer]:
+                    - checkbox
+                - cell "testnameupdate_1760686848907" [ref=e294]:
+                  - img "testnameupdate_1760686848907" [ref=e296]
+                - cell "testnameupdate_1760686848907" [ref=e297]:
+                  - link "testnameupdate_1760686848907" [ref=e299] [cursor=pointer]:
+                    - /url: /admin/products/edit/6d3f90c9-c229-4778-861f-2b33829f8c60
+                - cell "$123,456.00" [ref=e300]:
+                  - generic [ref=e301]: $123,456.00
+                - cell "tesSKUuu_1760686848907" [ref=e302]
+                - cell "3" [ref=e303]:
+                  - generic [ref=e304]: "3"
+                - cell [ref=e305]
+              - row "testnameupdate_1760686391407 testnameupdate_1760686391407 $123,456.00 tesSKUuu_1760686391407 3" [ref=e308]:
+                - cell [ref=e309]:
+                  - generic [ref=e312] [cursor=pointer]:
+                    - checkbox
+                - cell "testnameupdate_1760686391407" [ref=e314]:
+                  - img "testnameupdate_1760686391407" [ref=e316]
+                - cell "testnameupdate_1760686391407" [ref=e317]:
+                  - link "testnameupdate_1760686391407" [ref=e319] [cursor=pointer]:
+                    - /url: /admin/products/edit/23cdc16b-0bcf-43b4-af5b-f776346b61a3
+                - cell "$123,456.00" [ref=e320]:
+                  - generic [ref=e321]: $123,456.00
+                - cell "tesSKUuu_1760686391407" [ref=e322]
+                - cell "3" [ref=e323]:
+                  - generic [ref=e324]: "3"
+                - cell [ref=e325]
+              - row "tes nameee_1760686117821 tes nameee_1760686117821 $123,456.00 tesSKUuu_1760686117821 3" [ref=e328]:
+                - cell [ref=e329]:
+                  - generic [ref=e332] [cursor=pointer]:
+                    - checkbox
+                - cell "tes nameee_1760686117821" [ref=e334]:
+                  - img "tes nameee_1760686117821" [ref=e336]
+                - cell "tes nameee_1760686117821" [ref=e337]:
+                  - link "tes nameee_1760686117821" [ref=e339] [cursor=pointer]:
+                    - /url: /admin/products/edit/16b828ea-ee76-4a49-b4fb-ce32f12d30b4
+                - cell "$123,456.00" [ref=e340]:
+                  - generic [ref=e341]: $123,456.00
+                - cell "tesSKUuu_1760686117821" [ref=e342]
+                - cell "3" [ref=e343]:
+                  - generic [ref=e344]: "3"
+                - cell [ref=e345]
+              - row "testnameupdate_1760685848288 testnameupdate_1760685848288 $123,456.00 tesSKUuu_1760685848288 3" [ref=e348]:
+                - cell [ref=e349]:
+                  - generic [ref=e352] [cursor=pointer]:
+                    - checkbox
+                - cell "testnameupdate_1760685848288" [ref=e354]:
+                  - img "testnameupdate_1760685848288" [ref=e356]
+                - cell "testnameupdate_1760685848288" [ref=e357]:
+                  - link "testnameupdate_1760685848288" [ref=e359] [cursor=pointer]:
+                    - /url: /admin/products/edit/3dd94e8d-87ec-4234-b12e-3fc2fb6be156
+                - cell "$123,456.00" [ref=e360]:
+                  - generic [ref=e361]: $123,456.00
+                - cell "tesSKUuu_1760685848288" [ref=e362]
+                - cell "3" [ref=e363]:
+                  - generic [ref=e364]: "3"
+                - cell [ref=e365]
+              - row "testnameupdate_1760685488933 testnameupdate_1760685488933 $123,456.00 tesSKUuu_1760685488933 3" [ref=e368]:
+                - cell [ref=e369]:
+                  - generic [ref=e372] [cursor=pointer]:
+                    - checkbox
+                - cell "testnameupdate_1760685488933" [ref=e374]:
+                  - img "testnameupdate_1760685488933" [ref=e376]
+                - cell "testnameupdate_1760685488933" [ref=e377]:
+                  - link "testnameupdate_1760685488933" [ref=e379] [cursor=pointer]:
+                    - /url: /admin/products/edit/3e5ea664-3625-43f4-b9ab-684606b78db8
+                - cell "$123,456.00" [ref=e380]:
+                  - generic [ref=e381]: $123,456.00
+                - cell "tesSKUuu_1760685488933" [ref=e382]
+                - cell "3" [ref=e383]:
+                  - generic [ref=e384]: "3"
+                - cell [ref=e385]
+              - row "tes nameee_1760685115408 tes nameee_1760685115408 $123,456.00 tesSKUuu_1760685115408 3" [ref=e388]:
+                - cell [ref=e389]:
+                  - generic [ref=e392] [cursor=pointer]:
+                    - checkbox
+                - cell "tes nameee_1760685115408" [ref=e394]:
+                  - img "tes nameee_1760685115408" [ref=e396]
+                - cell "tes nameee_1760685115408" [ref=e397]:
+                  - link "tes nameee_1760685115408" [ref=e399] [cursor=pointer]:
+                    - /url: /admin/products/edit/4243ab99-f127-4678-8082-74ee099bdc16
+                - cell "$123,456.00" [ref=e400]:
+                  - generic [ref=e401]: $123,456.00
+                - cell "tesSKUuu_1760685115408" [ref=e402]
+                - cell "3" [ref=e403]:
+                  - generic [ref=e404]: "3"
+                - cell [ref=e405]
+              - row "testnameupdate_1760684965287 testnameupdate_1760684965287 $123,456.00 tesSKUuu_1760684965287 3" [ref=e408]:
+                - cell [ref=e409]:
+                  - generic [ref=e412] [cursor=pointer]:
+                    - checkbox
+                - cell "testnameupdate_1760684965287" [ref=e414]:
+                  - img "testnameupdate_1760684965287" [ref=e416]
+                - cell "testnameupdate_1760684965287" [ref=e417]:
+                  - link "testnameupdate_1760684965287" [ref=e419] [cursor=pointer]:
+                    - /url: /admin/products/edit/af83c5db-6320-47b4-8807-4f6e8bfe9107
+                - cell "$123,456.00" [ref=e420]:
+                  - generic [ref=e421]: $123,456.00
+                - cell "tesSKUuu_1760684965287" [ref=e422]
+                - cell "3" [ref=e423]:
+                  - generic [ref=e424]: "3"
+                - cell [ref=e425]
+              - row "tes nameee_1760684466923 tes nameee_1760684466923 $123,456.00 tesSKUuu_1760684466923 3" [ref=e428]:
+                - cell [ref=e429]:
+                  - generic [ref=e432] [cursor=pointer]:
+                    - checkbox
+                - cell "tes nameee_1760684466923" [ref=e434]:
+                  - img "tes nameee_1760684466923" [ref=e436]
+                - cell "tes nameee_1760684466923" [ref=e437]:
+                  - link "tes nameee_1760684466923" [ref=e439] [cursor=pointer]:
+                    - /url: /admin/products/edit/e0e0f984-4ea7-4626-bf70-fe3598a16512
+                - cell "$123,456.00" [ref=e440]:
+                  - generic [ref=e441]: $123,456.00
+                - cell "tesSKUuu_1760684466923" [ref=e442]
+                - cell "3" [ref=e443]:
+                  - generic [ref=e444]: "3"
+                - cell [ref=e445]
+              - row "tes nameee_1760684286329 tes nameee_1760684286329 $123,456.00 tesSKUuu_1760684286329 3" [ref=e448]:
+                - cell [ref=e449]:
+                  - generic [ref=e452] [cursor=pointer]:
+                    - checkbox
+                - cell "tes nameee_1760684286329" [ref=e454]:
+                  - img "tes nameee_1760684286329" [ref=e456]
+                - cell "tes nameee_1760684286329" [ref=e457]:
+                  - link "tes nameee_1760684286329" [ref=e459] [cursor=pointer]:
+                    - /url: /admin/products/edit/5aca1c79-beee-483f-856b-75585378e246
+                - cell "$123,456.00" [ref=e460]:
+                  - generic [ref=e461]: $123,456.00
+                - cell "tesSKUuu_1760684286329" [ref=e462]
+                - cell "3" [ref=e463]:
+                  - generic [ref=e464]: "3"
+                - cell [ref=e465]
+              - row "tes nameee_1760684122966 tes nameee_1760684122966 $123,456.00 tesSKUuu_1760684122966 3" [ref=e468]:
+                - cell [ref=e469]:
+                  - generic [ref=e472] [cursor=pointer]:
+                    - checkbox
+                - cell "tes nameee_1760684122966" [ref=e474]:
+                  - img "tes nameee_1760684122966" [ref=e476]
+                - cell "tes nameee_1760684122966" [ref=e477]:
+                  - link "tes nameee_1760684122966" [ref=e479] [cursor=pointer]:
+                    - /url: /admin/products/edit/bfa91990-ed68-4b9b-b442-515a2d984585
+                - cell "$123,456.00" [ref=e480]:
+                  - generic [ref=e481]: $123,456.00
+                - cell "tesSKUuu_1760684122966" [ref=e482]
+                - cell "3" [ref=e483]:
+                  - generic [ref=e484]: "3"
+                - cell [ref=e485]
+              - row "tes nameee_1760683775484 tes nameee_1760683775484 $123,456.00 tesSKUuu_1760683775484 3" [ref=e488]:
+                - cell [ref=e489]:
+                  - generic [ref=e492] [cursor=pointer]:
+                    - checkbox
+                - cell "tes nameee_1760683775484" [ref=e494]:
+                  - img "tes nameee_1760683775484" [ref=e496]
+                - cell "tes nameee_1760683775484" [ref=e497]:
+                  - link "tes nameee_1760683775484" [ref=e499] [cursor=pointer]:
+                    - /url: /admin/products/edit/cc661c20-79f3-474a-8bfd-387dde5a7efc
+                - cell "$123,456.00" [ref=e500]:
+                  - generic [ref=e501]: $123,456.00
+                - cell "tesSKUuu_1760683775484" [ref=e502]
+                - cell "3" [ref=e503]:
+                  - generic [ref=e504]: "3"
+                - cell [ref=e505]
+              - row "tes nameee_1760683452694 tes nameee_1760683452694 $123,456.00 tesSKUuu_1760683452694 3" [ref=e508]:
+                - cell [ref=e509]:
+                  - generic [ref=e512] [cursor=pointer]:
+                    - checkbox
+                - cell "tes nameee_1760683452694" [ref=e514]:
+                  - img "tes nameee_1760683452694" [ref=e516]
+                - cell "tes nameee_1760683452694" [ref=e517]:
+                  - link "tes nameee_1760683452694" [ref=e519] [cursor=pointer]:
+                    - /url: /admin/products/edit/40fcb8fc-8343-4816-93fb-cd3a703b82bb
+                - cell "$123,456.00" [ref=e520]:
+                  - generic [ref=e521]: $123,456.00
+                - cell "tesSKUuu_1760683452694" [ref=e522]
+                - cell "3" [ref=e523]:
+                  - generic [ref=e524]: "3"
+                - cell [ref=e525]
+              - row "testnameupdate_1760683242446 testnameupdate_1760683242446 $123,456.00 tesSKUuu_1760683242446 3" [ref=e528]:
+                - cell [ref=e529]:
+                  - generic [ref=e532] [cursor=pointer]:
+                    - checkbox
+                - cell "testnameupdate_1760683242446" [ref=e534]:
+                  - img "testnameupdate_1760683242446" [ref=e536]
+                - cell "testnameupdate_1760683242446" [ref=e537]:
+                  - link "testnameupdate_1760683242446" [ref=e539] [cursor=pointer]:
+                    - /url: /admin/products/edit/23510493-07fa-4a60-bd5f-0865f74cf8c7
+                - cell "$123,456.00" [ref=e540]:
+                  - generic [ref=e541]: $123,456.00
+                - cell "tesSKUuu_1760683242446" [ref=e542]
+                - cell "3" [ref=e543]:
+                  - generic [ref=e544]: "3"
+                - cell [ref=e545]
+              - row "tes nameee_1760682540350 tes nameee_1760682540350 $123,456.00 tesSKUuu_1760682540350 3" [ref=e548]:
+                - cell [ref=e549]:
+                  - generic [ref=e552] [cursor=pointer]:
+                    - checkbox
+                - cell "tes nameee_1760682540350" [ref=e554]:
+                  - img "tes nameee_1760682540350" [ref=e556]
+                - cell "tes nameee_1760682540350" [ref=e557]:
+                  - link "tes nameee_1760682540350" [ref=e559] [cursor=pointer]:
+                    - /url: /admin/products/edit/863fbba2-6e8e-41fa-943e-2fa57d97334b
+                - cell "$123,456.00" [ref=e560]:
+                  - generic [ref=e561]: $123,456.00
+                - cell "tesSKUuu_1760682540350" [ref=e562]
+                - cell "3" [ref=e563]:
+                  - generic [ref=e564]: "3"
+                - cell [ref=e565]
+              - row "tes nameee_1760682432531 tes nameee_1760682432531 $123,456.00 tesSKUuu_1760682432531 3" [ref=e568]:
+                - cell [ref=e569]:
+                  - generic [ref=e572] [cursor=pointer]:
+                    - checkbox
+                - cell "tes nameee_1760682432531" [ref=e574]:
+                  - img "tes nameee_1760682432531" [ref=e576]
+                - cell "tes nameee_1760682432531" [ref=e577]:
+                  - link "tes nameee_1760682432531" [ref=e579] [cursor=pointer]:
+                    - /url: /admin/products/edit/5975e05e-118e-4d19-9888-d7c2c29f7e62
+                - cell "$123,456.00" [ref=e580]:
+                  - generic [ref=e581]: $123,456.00
+                - cell "tesSKUuu_1760682432531" [ref=e582]
+                - cell "3" [ref=e583]:
+                  - generic [ref=e584]: "3"
+                - cell [ref=e585]
+              - row "tes nameee_1760682306638 tes nameee_1760682306638 $123,456.00 tesSKUuu_1760682306638 3" [ref=e588]:
+                - cell [ref=e589]:
+                  - generic [ref=e592] [cursor=pointer]:
+                    - checkbox
+                - cell "tes nameee_1760682306638" [ref=e594]:
+                  - img "tes nameee_1760682306638" [ref=e596]
+                - cell "tes nameee_1760682306638" [ref=e597]:
+                  - link "tes nameee_1760682306638" [ref=e599] [cursor=pointer]:
+                    - /url: /admin/products/edit/a8ecb198-e06e-4abb-8103-97372e4fca6b
+                - cell "$123,456.00" [ref=e600]:
+                  - generic [ref=e601]: $123,456.00
+                - cell "tesSKUuu_1760682306638" [ref=e602]
+                - cell "3" [ref=e603]:
+                  - generic [ref=e604]: "3"
+                - cell [ref=e605]
+          - generic [ref=e609]:
+            - generic [ref=e610]:
+              - generic [ref=e611]: Show
+              - textbox [ref=e616]: "20"
+              - generic [ref=e618]: per page
+            - generic [ref=e619]:
+              - combobox [ref=e623]:
+                - option "1" [disabled] [selected]
+                - option "1"
+                - option "2"
+                - option "3"
+                - option "4"
+                - option "5"
+                - option "6"
+              - link [ref=e626] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e627]
+              - link [ref=e630] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e631]
+              - generic [ref=e634]: 105 records
+      - generic [ref=e636]:
+        - generic [ref=e637]: © 2022 Evershop. All Rights Reserved.
+        - generic [ref=e639]: Version 2.0.1
+```

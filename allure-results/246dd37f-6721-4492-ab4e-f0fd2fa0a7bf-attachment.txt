@@ -1,0 +1,2 @@
+✅ Toaster message validated successfully!
+✅ Product "Mobile_1760692022510" successfully created in product grid.

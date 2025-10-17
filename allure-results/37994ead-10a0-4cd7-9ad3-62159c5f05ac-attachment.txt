@@ -1,0 +1,2 @@
+✅ Logged in once before all tests
+✅ Toaster message validated successfully!

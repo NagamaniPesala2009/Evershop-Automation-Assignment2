@@ -1,0 +1,7 @@
+✅ Database connected successfully
+Latest product from DB: {
+  product_id: 121,
+  sku: 'tesSKUuu_1760697772391',
+  price: '123456.0000',
+  name: 'Laptop_1760697772391'
+}

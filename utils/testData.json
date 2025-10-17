@@ -1,0 +1,15 @@
+{
+  "user": {
+    "name": "Test User",
+    "email": "testuser@example.com",
+    "password": "123456"
+  },
+  "admin": {
+    "email": "admin@admin.com",
+    "password": "admin@123455"
+    },
+    "defaultuser": {
+      "email" : "testtest123@gmail.com",
+      "password" :"test@123"
+    }
+  }

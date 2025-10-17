@@ -1,0 +1,160 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - link "EVERSHOP" [ref=e6] [cursor=pointer]:
+        - /url: http://localhost:3000/admin
+        - img [ref=e7]
+        - generic [ref=e11]: EVERSHOP
+      - generic [ref=e14]:
+        - img [ref=e16]
+        - textbox "Search" [ref=e18]
+      - link "A" [ref=e23] [cursor=pointer]:
+        - /url: "#"
+    - generic [ref=e24]:
+      - list [ref=e28]:
+        - listitem [ref=e29]:
+          - generic [ref=e32]: Quick links
+          - list [ref=e33]:
+            - listitem [ref=e34]:
+              - link "Dashboard" [ref=e35] [cursor=pointer]:
+                - /url: http://localhost:3000/admin
+                - img [ref=e37]
+                - text: Dashboard
+            - listitem [ref=e39]:
+              - link "New Product" [ref=e40] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/products/new
+                - img [ref=e42]
+                - text: New Product
+            - listitem [ref=e45]:
+              - link "New Coupon" [ref=e46] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/coupon/new
+                - img [ref=e48]
+                - text: New Coupon
+        - listitem [ref=e51]:
+          - generic [ref=e54]: Catalog
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - link "Products" [ref=e57] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/products
+                - img [ref=e59]
+                - text: Products
+            - listitem [ref=e62]:
+              - link "Categories" [ref=e63] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/categories
+                - img [ref=e65]
+                - text: Categories
+            - listitem [ref=e67]:
+              - link "Collections" [ref=e68] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/collections
+                - img [ref=e70]
+                - text: Collections
+            - listitem [ref=e72]:
+              - link "Attributes" [ref=e73] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/attributes
+                - img [ref=e75]
+                - text: Attributes
+        - listitem [ref=e77]:
+          - generic [ref=e80]: Sale
+          - list [ref=e81]:
+            - listitem [ref=e82]:
+              - link "Orders" [ref=e83] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/orders
+                - img [ref=e85]
+                - text: Orders
+        - listitem [ref=e87]:
+          - generic [ref=e90]: Customer
+          - list [ref=e91]:
+            - listitem [ref=e92]:
+              - link "Customers" [ref=e93] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/customers
+                - img [ref=e95]
+                - text: Customers
+        - listitem [ref=e97]:
+          - generic [ref=e100]: Promotion
+          - list [ref=e101]:
+            - listitem [ref=e102]:
+              - link "Coupons" [ref=e103] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/coupons
+                - img [ref=e105]
+                - text: Coupons
+        - listitem [ref=e108]:
+          - generic [ref=e111]: CMS
+          - list [ref=e112]:
+            - listitem [ref=e113]:
+              - link "Pages" [ref=e114] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/pages
+                - img [ref=e116]
+                - text: Pages
+            - listitem [ref=e118]:
+              - link "Widgets" [ref=e119] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/widgets
+                - img [ref=e121]
+                - text: Widgets
+        - listitem [ref=e123]:
+          - generic [ref=e125]:
+            - img [ref=e127]
+            - link "Setting" [ref=e129] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/setting/store
+          - list
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - heading "Dashboard" [level=1] [ref=e135]
+          - generic [ref=e136]:
+            - generic [ref=e137]:
+              - generic [ref=e138]:
+                - generic [ref=e139]:
+                  - heading "Sale Statistics" [level=2] [ref=e140]
+                  - generic [ref=e141]:
+                    - link "Daily" [ref=e143] [cursor=pointer]:
+                      - /url: "#"
+                    - link "Weekly" [ref=e145] [cursor=pointer]:
+                      - /url: "#"
+                    - link "Monthly" [ref=e147] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=e151]:
+                  - img [ref=e152]:
+                    - generic [ref=e154]:
+                      - generic [ref=e156]: May 31
+                      - generic [ref=e158]: Jun 30
+                      - generic [ref=e160]: Jul 31
+                      - generic [ref=e162]: Aug 31
+                      - generic [ref=e164]: Sep 30
+                      - generic [ref=e166]: Oct 31
+                    - generic [ref=e168]:
+                      - generic [ref=e170]: "0"
+                      - generic [ref=e172]: "1"
+                      - generic [ref=e174]: "2"
+                      - generic [ref=e176]: "3"
+                      - generic [ref=e178]: "4"
+                  - generic:
+                    - generic:
+                      - paragraph: Aug 31
+                      - list:
+                        - listitem: "count : 0"
+              - generic [ref=e181]:
+                - generic [ref=e182]:
+                  - heading "Best Sellers" [level=2] [ref=e183]
+                  - link "All products" [ref=e186] [cursor=pointer]:
+                    - /url: "#"
+                - table [ref=e189]:
+                  - rowgroup [ref=e190]:
+                    - row "Look like you just started. No bestsellers yet." [ref=e191]:
+                      - cell "Look like you just started. No bestsellers yet." [ref=e192]
+                      - cell [ref=e193]
+            - generic [ref=e195]:
+              - heading "Lifetime Sales" [level=2] [ref=e197]
+              - generic [ref=e200]:
+                - generic [ref=e203]: 0 orders
+                - generic [ref=e206]: $0.00 lifetime sale
+                - generic [ref=e209]: 0% of orders completed
+                - generic [ref=e212]: 0% of orders cancelled
+              - img [ref=e218]:
+                - img [ref=e222]
+        - generic [ref=e224]:
+          - generic [ref=e225]: © 2022 Evershop. All Rights Reserved.
+          - generic [ref=e227]: Version 2.0.1
+  - generic [ref=e228]: "0"
+```

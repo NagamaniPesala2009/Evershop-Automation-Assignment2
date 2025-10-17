@@ -1,0 +1,16 @@
+{
+  "generalinfo": {
+    "name": "Mobile",
+    "SKU": "tesSKUuu",
+    "price": 123456,
+    "weight" : 23,
+    "Quantity" : 3,
+    "updatename" : "Laptop"
+  },
+  "SEO": {
+    "urlkey": "testurlkeyyyy",
+    "metatitle": "testmetatitleeee",
+    "metakeyword" : "testkeywordddd",
+    "metadescription" : "testdescriptionnnnn"
+    }
+}

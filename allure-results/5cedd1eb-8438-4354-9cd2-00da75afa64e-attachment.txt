@@ -1,0 +1,3 @@
+✅ Database connected successfully
+Product count: 106
+updated productname stored in db   :"testnameupdate_1760691887989"

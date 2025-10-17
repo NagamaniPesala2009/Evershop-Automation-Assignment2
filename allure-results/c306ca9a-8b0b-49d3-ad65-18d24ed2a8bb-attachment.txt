@@ -1,0 +1,3 @@
+✅ Logged in once before all tests
+✅ Toaster message validated successfully!
+✅ Product "Mobile_1760697684340" successfully created in product grid.

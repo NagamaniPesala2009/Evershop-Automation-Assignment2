@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","666","Verify created/updated product exists in DB","chromium","Thu Oct 16 18:55:26 IST 2025","passed","Thu Oct 16 18:55:26 IST 2025","","Productcrudtest.spec.ts","",""
+"","31827","TC02 - update Product name","chromium","Fri Oct 17 11:34:51 IST 2025","broken","Fri Oct 17 11:35:23 IST 2025","Subscription flow POM","Productcrudtest.spec.ts","",""
+"","22938","TC01 - Create Product","chromium","Fri Oct 17 11:34:21 IST 2025","passed","Fri Oct 17 11:34:44 IST 2025","Subscription flow POM","Productcrudtest.spec.ts","",""
+"","14995","Verify created/updated product exists in DB","chromium","Fri Oct 17 11:36:02 IST 2025","passed","Fri Oct 17 11:36:17 IST 2025","Subscription flow POM","Productcrudtest.spec.ts","",""
+"","30996","TC03 - update Uploaded image","chromium","Fri Oct 17 11:35:24 IST 2025","broken","Fri Oct 17 11:35:55 IST 2025","Subscription flow POM","Productcrudtest.spec.ts","",""

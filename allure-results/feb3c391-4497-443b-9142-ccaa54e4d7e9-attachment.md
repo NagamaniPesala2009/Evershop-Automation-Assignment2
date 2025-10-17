@@ -1,0 +1,274 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - link "EVERSHOP" [ref=e6] [cursor=pointer]:
+      - /url: http://localhost:3000/admin
+      - img [ref=e7]
+      - generic [ref=e11]: EVERSHOP
+    - generic [ref=e14]:
+      - img [ref=e16]
+      - textbox "Search" [ref=e18]
+    - link "A" [ref=e23] [cursor=pointer]:
+      - /url: "#"
+  - generic [ref=e24]:
+    - list [ref=e28]:
+      - listitem [ref=e29]:
+        - generic [ref=e32]: Quick links
+        - list [ref=e33]:
+          - listitem [ref=e34]:
+            - link "Dashboard" [ref=e35] [cursor=pointer]:
+              - /url: http://localhost:3000/admin
+              - img [ref=e37]
+              - text: Dashboard
+          - listitem [ref=e39]:
+            - link "New Product" [ref=e40] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/products/new
+              - img [ref=e42]
+              - text: New Product
+          - listitem [ref=e45]:
+            - link "New Coupon" [ref=e46] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/coupon/new
+              - img [ref=e48]
+              - text: New Coupon
+      - listitem [ref=e51]:
+        - generic [ref=e54]: Catalog
+        - list [ref=e55]:
+          - listitem [ref=e56]:
+            - link "Products" [ref=e57] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/products
+              - img [ref=e59]
+              - text: Products
+          - listitem [ref=e62]:
+            - link "Categories" [ref=e63] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/categories
+              - img [ref=e65]
+              - text: Categories
+          - listitem [ref=e67]:
+            - link "Collections" [ref=e68] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/collections
+              - img [ref=e70]
+              - text: Collections
+          - listitem [ref=e72]:
+            - link "Attributes" [ref=e73] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/attributes
+              - img [ref=e75]
+              - text: Attributes
+      - listitem [ref=e77]:
+        - generic [ref=e80]: Sale
+        - list [ref=e81]:
+          - listitem [ref=e82]:
+            - link "Orders" [ref=e83] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/orders
+              - img [ref=e85]
+              - text: Orders
+      - listitem [ref=e87]:
+        - generic [ref=e90]: Customer
+        - list [ref=e91]:
+          - listitem [ref=e92]:
+            - link "Customers" [ref=e93] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/customers
+              - img [ref=e95]
+              - text: Customers
+      - listitem [ref=e97]:
+        - generic [ref=e100]: Promotion
+        - list [ref=e101]:
+          - listitem [ref=e102]:
+            - link "Coupons" [ref=e103] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/coupons
+              - img [ref=e105]
+              - text: Coupons
+      - listitem [ref=e108]:
+        - generic [ref=e111]: CMS
+        - list [ref=e112]:
+          - listitem [ref=e113]:
+            - link "Pages" [ref=e114] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/pages
+              - img [ref=e116]
+              - text: Pages
+          - listitem [ref=e118]:
+            - link "Widgets" [ref=e119] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/widgets
+              - img [ref=e121]
+              - text: Widgets
+      - listitem [ref=e123]:
+        - generic [ref=e125]:
+          - img [ref=e127]
+          - link "Setting" [ref=e129] [cursor=pointer]:
+            - /url: http://localhost:3000/admin/setting/store
+        - list
+    - generic [ref=e130]:
+      - generic [ref=e131]:
+        - generic [ref=e133]:
+          - link [ref=e134] [cursor=pointer]:
+            - /url: http://localhost:3000/admin/products
+            - img [ref=e136]
+          - heading "Create a new product" [level=1] [ref=e139]
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - generic [ref=e142]:
+              - generic [ref=e143]:
+                - heading "General" [level=2] [ref=e145]
+                - generic [ref=e148]:
+                  - generic [ref=e149]:
+                    - generic [ref=e150]: Name
+                    - textbox "Name" [active] [ref=e152]
+                    - generic [ref=e154]:
+                      - img [ref=e155]
+                      - generic [ref=e157]: This field can not be empty
+                  - generic [ref=e158]:
+                    - generic [ref=e160]:
+                      - generic [ref=e161]: SKU
+                      - textbox "SKU" [ref=e163]: tesSKUuu_1760686304689
+                    - generic [ref=e166]:
+                      - generic [ref=e167]: Price
+                      - generic [ref=e168]:
+                        - textbox "Price" [ref=e169]: "123456"
+                        - generic [ref=e171]: USD
+                    - generic [ref=e173]:
+                      - generic [ref=e174]: Weight
+                      - generic [ref=e175]:
+                        - textbox "Weight" [ref=e176]: "23"
+                        - generic [ref=e178]: kg
+                  - generic [ref=e179]:
+                    - generic [ref=e180]: Category
+                    - link "Select category" [ref=e181] [cursor=pointer]:
+                      - /url: "#"
+                  - generic [ref=e182]:
+                    - generic [ref=e183]: Tax class
+                    - generic [ref=e184]:
+                      - combobox "Tax class" [ref=e185]:
+                        - option "None" [selected]
+                        - option "Taxable Goods"
+                      - img [ref=e188]
+                  - generic [ref=e190]:
+                    - generic [ref=e191]: Description
+                    - generic [ref=e195]:
+                      - link [ref=e196] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e197]
+                      - link [ref=e199] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e200]
+                      - link [ref=e202] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e203]
+                      - link [ref=e205] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e206]
+                      - link [ref=e208] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e209]
+                      - link [ref=e212] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e213]
+                      - link [ref=e216] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e217]
+                      - link [ref=e219] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e220]
+              - generic [ref=e222]:
+                - heading "Media" [level=2] [ref=e224]
+                - generic [ref=e228]:
+                  - img [ref=e232] [cursor=pointer]
+                  - img [ref=e237] [cursor=pointer]
+              - generic [ref=e239]:
+                - heading "Search engine optimize" [level=2] [ref=e241]
+                - generic [ref=e244]:
+                  - generic [ref=e245]:
+                    - generic [ref=e246]: Url key
+                    - textbox [ref=e248]: testurlkeyyyy_1760686304689
+                  - generic [ref=e250]:
+                    - generic [ref=e251]: Meta title
+                    - textbox [ref=e253]: testmetatitleeee
+                  - generic [ref=e255]:
+                    - generic [ref=e256]: Meta keywords
+                    - textbox [ref=e258]: testkeywordddd
+                  - generic [ref=e260]:
+                    - generic [ref=e261]: Meta description
+                    - textbox "Meta description" [ref=e263]: testdescriptionnnnn
+            - generic [ref=e265]:
+              - generic [ref=e266]:
+                - heading "Product status" [level=2] [ref=e268]
+                - generic [ref=e271]:
+                  - generic [ref=e272]: Status
+                  - generic [ref=e273]:
+                    - generic [ref=e275] [cursor=pointer]:
+                      - radio "Disabled"
+                      - generic [ref=e277]: Disabled
+                    - generic [ref=e279] [cursor=pointer]:
+                      - radio "Enabled" [checked]
+                      - generic [ref=e282]: Enabled
+                - generic [ref=e285]:
+                  - generic [ref=e286]: Visibility
+                  - generic [ref=e287]:
+                    - generic [ref=e289] [cursor=pointer]:
+                      - radio "Not visible"
+                      - generic [ref=e291]: Not visible
+                    - generic [ref=e293] [cursor=pointer]:
+                      - radio "Visible" [checked]
+                      - generic [ref=e296]: Visible
+              - generic [ref=e297]:
+                - heading "Inventory" [level=2] [ref=e299]
+                - generic [ref=e302]:
+                  - generic [ref=e303]: Manage stock?
+                  - generic [ref=e304]:
+                    - generic [ref=e306] [cursor=pointer]:
+                      - radio "No"
+                      - generic [ref=e308]: "No"
+                    - generic [ref=e310] [cursor=pointer]:
+                      - radio "Yes" [checked]
+                      - generic [ref=e313]: "Yes"
+                - generic [ref=e316]:
+                  - generic [ref=e317]: Stock availability
+                  - generic [ref=e318]:
+                    - generic [ref=e320] [cursor=pointer]:
+                      - radio "No"
+                      - generic [ref=e322]: "No"
+                    - generic [ref=e324] [cursor=pointer]:
+                      - radio "Yes" [checked]
+                      - generic [ref=e327]: "Yes"
+                - generic [ref=e330]:
+                  - generic [ref=e331]: Quantity
+                  - textbox "Quantity" [ref=e333]: "3"
+              - generic [ref=e335]:
+                - generic [ref=e336]:
+                  - heading "Attribute group" [level=3] [ref=e338]
+                  - generic [ref=e342]:
+                    - combobox [ref=e343]:
+                      - option "Please select" [disabled]
+                      - option "Default" [selected]
+                    - img [ref=e346]
+                - generic [ref=e348]:
+                  - heading "Attributes" [level=3] [ref=e350]
+                  - table [ref=e352]:
+                    - rowgroup [ref=e353]:
+                      - row "Color Yellow" [ref=e354]:
+                        - cell "Color" [ref=e355]
+                        - cell "Yellow" [ref=e356]:
+                          - generic [ref=e358]:
+                            - combobox [ref=e359]:
+                              - option "Please select" [disabled]
+                              - option "White"
+                              - option "Black"
+                              - option "Yellow" [selected]
+                            - img [ref=e362]
+                      - row "Size XL" [ref=e364]:
+                        - cell "Size" [ref=e365]
+                        - cell "XL" [ref=e366]:
+                          - generic [ref=e368]:
+                            - combobox [ref=e369]:
+                              - option "Please select" [disabled]
+                              - option "XXL"
+                              - option "XL" [selected]
+                              - option "SM"
+                            - img [ref=e372]
+          - generic [ref=e374]:
+            - button "Cancel" [ref=e375] [cursor=pointer]
+            - button "Save" [ref=e376] [cursor=pointer]
+      - generic [ref=e378]:
+        - generic [ref=e379]: © 2022 Evershop. All Rights Reserved.
+        - generic [ref=e381]: Version 2.0.1
+```

@@ -1,0 +1,12 @@
+✅ Database connected successfully
+Latest product from DB: {
+  product_id: 125,
+  product_name: 'Laptop_1760698695415',
+  sku: 'tesSKUuu_1760698695415',
+  price: '123456.0000',
+  created_at: 2025-10-17T10:58:27.392Z,
+  origin_image: '/assets/catalog/4134/7442/samplejpgimage-50kbmb.jpg',
+  thumb_image: null,
+  listing_image: null,
+  single_image: null
+}
